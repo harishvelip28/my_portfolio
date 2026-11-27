@@ -6,11 +6,11 @@ export const experience: Job[] = [
     company: 'Tiniva',
     period: 'Oct 2025 - Present',
     points: [
-      'Built and maintain a travel booking web application in Angular, owning the frontend independently end to end.',
-      'Integrated multiple third-party flight and hotel booking APIs, handling search, availability, pricing and booking workflows.',
-      'Designed reusable, modular Angular components to speed up feature development across the booking flow.',
-      'Worked with backend and product teams to define API contracts and ensure reliable data integration.',
-      'Optimized performance and ensured a responsive, cross-browser compatible booking experience.',
+      'Own the frontend of six Angular apps end to end. Built a B2B hotel and holiday-package booking engine for travel agents (Angular 14 with Angular Universal SSR), covering search, pre-booking, quotations, booking confirmation, agent wallet and Cashfree payments.',
+      'Built HolidaysAI, a B2C holiday-planning website with "Plan with AI" and "Chat with AI" trip builders, dynamic packages (hotels, transfers, activities, cruises) and online payment, styled with Tailwind CSS.',
+      'Developed a hotel extranet (Angular 11) for property onboarding, inventory, rate plans, pricing, promotions, tax configuration, bookings, reports and audit logs, and white-labelled it for multiple travel clients.',
+      'Implemented role-based access control with custom Angular directives, so each user sees only the screens and actions their role allows.',
+      'Integrated supplier APIs (TBO, Hotelbeds), supplier content mapping and OTA/channel-manager screens; built PDF vouchers, CSV exports, map views and S3 uploads.',
     ],
   },
   {

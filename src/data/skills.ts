@@ -3,7 +3,19 @@ import type { SkillGroup } from '../types'
 export const skills: SkillGroup[] = [
   {
     category: 'Frontend',
-    items: ['Angular', 'TypeScript', 'React', 'JavaScript (ES6)', 'HTML5', 'CSS3', 'Bootstrap'],
+    items: [
+      'Angular (v11–v14)',
+      'TypeScript',
+      'RxJS',
+      'Angular Material',
+      'Angular Universal (SSR)',
+      'React',
+      'JavaScript (ES6)',
+      'HTML5',
+      'CSS3',
+      'Bootstrap',
+      'Tailwind CSS',
+    ],
   },
   {
     category: 'Backend & Database',
@@ -11,7 +23,18 @@ export const skills: SkillGroup[] = [
   },
   {
     category: 'Integration & Tools',
-    items: ['REST API Integration', 'Git/GitHub', 'Figma', 'Postman', 'AI & Prompt Engineering'],
+    items: [
+      'REST API Integration',
+      'TBO / Hotelbeds APIs',
+      'Cashfree / Stripe',
+      'AWS S3',
+      'Firebase',
+      'Leaflet / Google Maps',
+      'Git/GitHub',
+      'Figma',
+      'Postman',
+      'AI & Prompt Engineering',
+    ],
   },
   {
     category: 'Testing & Automation',
