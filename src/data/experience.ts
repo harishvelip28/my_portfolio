@@ -20,9 +20,9 @@ export const experience: Job[] = [
     points: [
       'Developed responsive web applications in Angular, integrated with Node.js and Express backends.',
       'Translated Figma mockups into pixel-perfect, responsive designs.',
-      'Built custom UI components to meet unique business requirements.',
+      'Built custom UI components to meet unique business requirements, delivering features in Agile sprints with Git-based version control.',
       'Ensured cross-browser compatibility (90%+) and accessibility compliance.',
-      'Wrote unit tests to deliver reliable browser functionality.',
+      'Wrote unit tests for components and services to deliver reliable browser functionality.',
     ],
   },
   {

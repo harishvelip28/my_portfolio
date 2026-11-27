@@ -15,6 +15,10 @@ export const skills: SkillGroup[] = [
       'CSS3',
       'Bootstrap',
       'Tailwind CSS',
+      'JavaScript Frameworks',
+      'Responsive Design',
+      'Cross-browser Compatibility',
+      'Accessibility (WCAG)',
     ],
   },
   {
@@ -24,20 +28,27 @@ export const skills: SkillGroup[] = [
   {
     category: 'Integration & Tools',
     items: [
-      'REST API Integration',
+      'REST APIs',
       'TBO / Hotelbeds APIs',
       'Cashfree / Stripe',
       'AWS S3',
       'Firebase',
       'Leaflet / Google Maps',
-      'Git/GitHub',
+      'Version Control (Git/GitHub)',
       'Figma',
       'Postman',
       'AI & Prompt Engineering',
     ],
   },
   {
-    category: 'Testing & Automation',
-    items: ['BDD Frameworks', 'UI Automator', 'Vector CANalyzer'],
+    category: 'Testing, CI & Process',
+    items: [
+      'Unit Testing',
+      'Continuous Integration (GitHub Actions)',
+      'Agile / Scrum',
+      'BDD Frameworks',
+      'UI Automator',
+      'Vector CANalyzer',
+    ],
   },
 ]
